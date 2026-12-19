@@ -41,7 +41,7 @@ margarine7 принимает в Telegram ссылку на видео, загр
 - `requirements.txt` — зависимости Python.
 - `.env.example` — шаблон конфигурации, без действующих секретов.
 - `deploy.sh` — обновление кода, зависимостей и systemd службы для уже клонированного репозитория.
-- `.github/workflows/deploy.yml` — запуск deploy script при push в `main`, используя GitHub Actions secrets.
+- `.github/workflows/deploy.yml` — ручной запуск развёртывания из `main` через Actions → Deploy margarine7 to Server2 → Run workflow, используя GitHub Actions secrets.
 
 ## Установка на Ubuntu
 
